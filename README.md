@@ -55,7 +55,7 @@ Full-Stack Development | Software Engineering | Web Applications | API Developme
 
 ## 📫 Contact
 
-- LinkedIn: https://www.linkedin.com/in/bruno-fagundes-cybersecurity/
+- LinkedIn: https://www.linkedin.com/in/bruno-fagundes-develop/
 - Email: brunobf_52@hotmail.com
 
 **Open to remote opportunities and international collaboration.**
